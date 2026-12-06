@@ -2,7 +2,7 @@
 // @name         secret bathroom time
 // @description  poof!
 // @namespace    http://tampermonkey.net/
-// @version      2026.11.7
+// @version      2026.12.6
 // @author       You
 // @match        https://*/*
 // @match        http://*/*
