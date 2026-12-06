@@ -12,7 +12,7 @@
 
 
 var DEBUG = 1;
-var AGGRESSION = 14;
+var AGGRESSION = 15;
 
 
 // SITES
@@ -316,6 +316,16 @@ function debug(log, level = 0) {
             debug(`[tampermonkey] :: done`)
         }, 2000);
 
+    }
+
+    if (AGGRESSION === 15) {
+        if (document.body) {
+            hideAllSites(sites).catch(console.error);
+        }
+        setTimeout(() => hideAllSites(sites).catch(console.error), 2000); // Catch late JS hydration
+        setInterval(() => {
+            hideAllSites(sites).catch(console.error);
+        }, 60000);
     }
 
 })();
